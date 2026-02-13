@@ -7,6 +7,11 @@ Meryem Kachani
 This project aims to detect fraudulent credit card transactions using supervised machine learning algorithms. Due to the highly imbalanced nature of the dataset, SMOTE was applied to balance the classes. MLflow was used to track experiments and compare model performance.
 
 ##  Dataset
+The dataset used in this project is publicly available on Kaggle:
+Credit Card Fraud Detection Dataset  
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+Download the dataset and place the file `creditcard.csv` in the root directory of the project before running the script.
+
 - Source: Kaggle - Credit Card Fraud Detection
 - Total transactions: 284,807
 - Fraud cases: 492
